@@ -10,6 +10,7 @@ body {
   height: 100vh;
   height: 100dvh;
   display: flex;
+  flex-direction: column;
   justify-content: center; 
   align-items: center;
   margin: 0;
@@ -33,6 +34,26 @@ body {
 
 .err {
   display: none;
+  color: red;
+  font-size: 0.7rem;
+}
+
+footer {
+  background-color:rgb(101, 123, 196);
+  width: 100%;
+  text-align: center;
+  font-weight: bold;
+  padding: 0.7rem;
+  color:white;
+}
+
+footer a {
+  text-decoration: underline;
+  color: white;
+}
+
+footer a:hover {
+  font-style: italic;
 }
 
 form {
@@ -72,10 +93,10 @@ input, select {
 }
 
 label {
-  display: block;
+  display: inline-block;
   font-size: 0.8rem;
   font-weight: bold;
-  margin-bottom: 1rem;
+  margin-bottom: 0.3rem;
 }
 
 main {

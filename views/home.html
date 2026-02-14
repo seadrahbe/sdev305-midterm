@@ -19,11 +19,11 @@
 
     </header>
 
-    <form>
+    <form id="travel-form" action="/thank-you" method="get">
 
       <div id="destination-div">
-        <label for="destination">Destination</label>
-        <span class = "err" id="err-destination">TBD</span>
+        <label for="destination" id="destlabel">Destination</label>
+        <span class = "err" id="err-destination">Destination must be selected.</span>
           <select id="destination" name="destination">
             <option value="none">Choose a destination...</option>
             <option value="bali">Bali, Indonesia</option>
@@ -33,13 +33,14 @@
           </select>
       </div>
 
-      <div id="departure-div">
+      <div id="departure-div"">
         <label for="departure">Departure Date</label>
         <input type="date" id="departure" name="departure">
       </div>
 
       <div id="travelers-div">
-        <label for="travelers">Number of Travelers</label>
+        <label for="travelers" id="tlabel">Number of Travelers</label>
+        <span class = "err" id="err-travelers">Must be greater than 0.</span>
         <input type="number" id="travelers" name="travelers" value = 0>
       </div>
       <button type="submit" id="submit">Find My Vacation</button>
@@ -47,7 +48,7 @@
 
   </main>
 
-  <footer>GitHub Repository: </footer>
+    <footer>GitHub Repository: <a href = "https://github.com/seadrahbe/sdev305-midterm.git">https://github.com/seadrahbe/sdev305-midterm.git</a></footer>
   
-</body>
+  </body>
 </html>
