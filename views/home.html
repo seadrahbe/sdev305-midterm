@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vacation Booking</title>
+  <script src="js/midterm.js" defer></script>
+  <link rel="stylesheet" href="styles/midterm.css">
+  <link rel="icon" href="img/vacation-favicon.png">
+</head>
+<body>
+
+  <main>
+    <header>
+      <img id="banner" src="img/vacation-banner.jpg" alt="The sun peeking over the edge of the horizon at a tropical beach.">
+      <div id="overlay">
+          <h1 id="overlay-text">Book Your Dream Vacation</h1>
+      </div>
+
+    </header>
+
+    <form>
+
+      <div id="destination-div">
+        <label for="destination">Destination</label>
+        <span class = "err" id="err-destination">TBD</span>
+          <select id="destination" name="destination">
+            <option value="none">Choose a destination...</option>
+            <option value="bali">Bali, Indonesia</option>
+            <option value="paris">Paris, France</option>
+            <option value="maldives">Maldives</option>
+            <option value="new-york">New York City, USA</option>
+          </select>
+      </div>
+
+      <div id="departure-div">
+        <label for="departure">Departure Date</label>
+        <input type="date" id="departure" name="departure">
+      </div>
+
+      <div id="travelers-div">
+        <label for="travelers">Number of Travelers</label>
+        <input type="number" id="travelers" name="travelers" value = 0>
+      </div>
+      <button type="submit" id="submit">Find My Vacation</button>
+    </form>
+
+  </main>
+
+  <footer>GitHub Repository: </footer>
+  
+</body>
+</html>
